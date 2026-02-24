@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WeatherVision</string>
+    <string name="tagline">Your Personal Weather Companion</string>
+    <string name="app_logo">WeatherVision Logo</string>
+</resources>

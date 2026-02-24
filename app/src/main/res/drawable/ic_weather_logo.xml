@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- ☀️ Sun outer glow -->
+    <path
+        android:fillColor="#33FDB813"
+        android:pathData="M50,32 m-22,0 a22,22 0 1,1 44,0 a22,22 0 1,1 -44,0" />
+
+    <!-- ☀️ Sun mid glow -->
+    <path
+        android:fillColor="#66FDB813"
+        android:pathData="M50,32 m-18,0 a18,18 0 1,1 36,0 a18,18 0 1,1 -36,0" />
+
+    <!-- ☀️ Sun core -->
+    <path
+        android:fillColor="#FDB813"
+        android:pathData="M50,32 m-13,0 a13,13 0 1,1 26,0 a13,13 0 1,1 -26,0" />
+
+    <!-- ☀️ Sun highlight -->
+    <path
+        android:fillColor="#FFFDE7"
+        android:pathData="M45,24 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+
+    <!-- ☀️ Rays -->
+    <path
+        android:strokeColor="#FDB813"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="
+            M50,6 L50,14
+            M50,50 L50,58
+            M72,32 L80,32
+            M28,32 L20,32
+            M65,17 L71,11
+            M35,17 L29,11
+            M65,47 L71,53
+            M35,47 L29,53" />
+
+    <!-- ☁️ Cloud — back/shadow layer (gives depth) -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="
+            M27,60
+            Q16,60 16,50
+            Q16,42 23,40
+            Q22,34 29,33
+            Q36,22 48,26
+            Q58,20 67,28
+            Q76,28 76,37
+            Q82,39 82,47
+            Q82,58 70,60 Z" />
+
+    <!-- ☁️ Cloud — main white body -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="
+            M26,58
+            Q15,58 15,48
+            Q15,40 22,38
+            Q21,32 28,31
+            Q35,20 47,24
+            Q57,18 66,26
+            Q75,26 75,35
+            Q81,37 81,45
+            Q81,56 69,58 Z" />
+
+    <!-- ☁️ Cloud highlight top-left (gives roundness) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M30,35
+            Q28,30 35,28
+            Q42,22 50,25
+            Q44,24 38,30
+            Q33,33 30,38 Z" />
+
+    <!-- ☁️ Cloud subtle inner shadow bottom -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="
+            M26,56
+            Q20,55 18,50
+            Q22,54 30,55
+            Q50,58 69,56
+            Q65,58 60,58
+            Q40,60 26,58 Z" />
+
+    <!-- 🌧 Raindrop 1 — tapered teardrop -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="
+            M38,64
+            Q36,70 38,76
+            Q40,70 38,64 Z" />
+    <!-- Raindrop 1 highlight -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M37.2,66 Q36.5,69 37.2,71 Q37.8,69 37.2,66 Z" />
+
+    <!-- 🌧 Raindrop 2 -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="
+            M52,67
+            Q50,73 52,79
+            Q54,73 52,67 Z" />
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M51.2,69 Q50.5,72 51.2,74 Q51.8,72 51.2,69 Z" />
+
+    <!-- 🌧 Raindrop 3 -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="
+            M66,65
+            Q64,71 66,77
+            Q68,71 66,65 Z" />
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M65.2,67 Q64.5,70 65.2,72 Q65.8,70 65.2,67 Z" />
+
+</vector>
