@@ -1,5 +1,6 @@
 package com.example.weathervision.ui.home
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.*
 import android.util.AttributeSet
@@ -68,7 +69,7 @@ class AnimatedSkyView @JvmOverloads constructor(
             val px = cx + dx
             val py = cy + dy
 
-            // Soft shadow below each puff
+
             val shadowPaint = Paint(Paint.ANTI_ALIAS_FLAG)
             shadowPaint.shader = RadialGradient(
                 px, py + r * 0.25f, r,
@@ -78,7 +79,7 @@ class AnimatedSkyView @JvmOverloads constructor(
             )
             canvas.drawCircle(px, py + r * 0.25f, r, shadowPaint)
 
-            // Main puff — white center fading to transparent at edge
+
             val bodyPaint = Paint(Paint.ANTI_ALIAS_FLAG)
             bodyPaint.shader = RadialGradient(
                 px, py - r * 0.15f, r,
@@ -94,6 +95,7 @@ class AnimatedSkyView @JvmOverloads constructor(
         }
     }
 
+    @SuppressLint("DrawAllocation")
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
         if (width == 0 || height == 0) return
